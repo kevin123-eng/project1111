@@ -1,0 +1,6 @@
+username,password,role,subject,name,id_number,contact,age,country,address,education_grade
+admin,123,admin,N/A,System Admin,A001,000-0000,40,Hong Kong,Admin Office,N/A
+math_teacher,pass,teacher,Math,Dr. Alice Wong,T101,9123-4567,35,Hong Kong,123 Scholar Lane,N/A
+sci_teacher,pass,teacher,Science,Mr. Bob Smith,T102,9876-5432,42,Hong Kong,456 Science Rd,N/A
+student01,123,student,Math;Science,John Doe,S001,8888-1111,16,Hong Kong,Flat 7,Grade 10
+student02,123,student,Math,Jane Chan,S002,8888-2222,15,Hong Kong,Flat 9,Grade 10

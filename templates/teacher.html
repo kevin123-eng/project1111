@@ -1,0 +1,19 @@
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<div class="container mt-4">
+    <h2>Teacher Portal: {{ subject }}</h2>
+    <div class="card p-4 shadow-sm mb-4">
+        <form action="/post_data" method="POST" class="row g-3">
+            <div class="col-md-3">
+                <select name="student" class="form-select">{% for s in students %}<option value="{{s.username}}">{{s.name}}</option>{% endfor %}</select>
+            </div>
+            <div class="col-md-3">
+                <select name="class_grade" class="form-select">{% for g in range(6,13) %}<option>Grade {{g}}</option>{% endfor %}</select>
+            </div>
+            <div class="col-md-2">
+                <select name="grade" class="form-select"><option>A+</option><option>A</option><option>B</option><option>C</option></select>
+            </div>
+            <input type="hidden" name="subject" value="{{subject}}">
+            <div class="col-md-2"><button class="btn btn-success w-100">Save Record</button></div>
+        </form>
+    </div>
+</div>

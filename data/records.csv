@@ -1,0 +1,8 @@
+student,teacher,subject,grade,status,class_grade
+student01,math_teacher,Math,A+,Present,Grade 10
+student02,math_teacher,Math,B,Late,Grade 10
+student01,sci_teacher,Science,A,Present,Grade 10
+student01,sci_teacher,Science,N/A,Present,Grade 10
+student02,math_teacher,Math,A,Present,Grade 10student01,math_teacher,,N/A,Present,
+student01,math_teacher,Math,A+,N/A,Grade 6
+student01,math_teacher,,N/A,Present,
